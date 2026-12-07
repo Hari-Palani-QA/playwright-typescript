@@ -1,6 +1,8 @@
 import {test,expect} from '@playwright/test';
 
 test('Mock API',{tag :'@smoke'},async({page})=>{
+
+   //TestQA
  const data=[
 {
     "name": "Strawberry",
