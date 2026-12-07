@@ -1,0 +1,12 @@
+Generated Token is : "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJUT0tFTlNVQkpFQ1QiLCJleHAiOjE3OTY2MTk0NDZ9.ta14mAdbbdSjmEzRZSOu288NR83IqFXVcNphwAK-qX8"
+{
+  success: true,
+  results: [
+    {
+      po_reference: 'QA-Test11112026-6',
+      success: false,
+      error: 'Exception :ERROR=Could not save Order -  - SaveErrorNotUnique=ORA-00001: unique constraint (CENTRA.C_ORDER_POREFERENCE) violated\n' +
+        'ERROR=Header not savedERROR=Header not saved'
+    }
+  ]
+}
