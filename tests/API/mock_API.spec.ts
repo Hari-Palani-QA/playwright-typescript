@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 
-test('Mock API',async({page})=>{
+test('Mock API',{tag :'@smoke'},async({page})=>{
  const data=[
 {
     "name": "Strawberry",
