@@ -5,6 +5,7 @@ import { Buffer } from 'buffer';
 
 //Generate the Token using token URL
 test('DMS API Post',{tag :'@regression'},async({request})=>{
+  // Testing automatic Jenkins CI/CD trigger
     const baseUrl="http://192.168.0.150:8098/ngerpdmsapi";
     const auth=Buffer.from('admin:admin123').toString('base64');
     const tokenUrl=`${baseUrl}/ngerpdmsapiinit`;
