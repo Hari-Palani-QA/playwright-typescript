@@ -4,7 +4,7 @@ import { Buffer } from 'buffer';
 
 
 //Generate the Token using token URL
-test('DMS API Post',async({request})=>{
+test('DMS API Post',{tag :'@regression'},async({request})=>{
     const baseUrl="http://192.168.0.150:8098/ngerpdmsapi";
     const auth=Buffer.from('admin:admin123').toString('base64');
     const tokenUrl=`${baseUrl}/ngerpdmsapiinit`;
